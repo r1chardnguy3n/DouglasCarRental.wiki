@@ -14,7 +14,7 @@
   5. Go to the repository and download the Database file = `douglascarrental.sql`. This file in inside the Data Base branch on the repository.  
 
   6. Go back to phpMyAdmin page: Click import >> Choose the file from your PC >> and click on Go on the Bottom of the page >> after that the Database will be added to your database list and will be ready for use.  
-
+![](https://imgur.com/a/zFNKDnW)
   7. Download the Software Engineering Folder to your PC >> drag the folder to the left panel (Project Explorer) of your Eclipse program.  
 
   8. Take both of the jar files that are found inside the folder and installed on the project >> Right Click over project folder in Eclipse >> Properties >> Java build path >> Libraries Tab >> Add External Jars >> Select each Jar file >> Open >> Apply >> OK.
