@@ -17,6 +17,8 @@
 ![](https://i.imgur.com/HWnIfww.png)
   7. Now download the repository that you will find in: https://github.com/r1chardnguy3n/DouglasCarRental - And open it in your eclipse.
 ![](https://i.imgur.com/B64qRcl.png)
+![](https://i.imgur.com/cQgppYs.png)
+![](https://i.imgur.com/N4Tgeut.png)
   8. Take both of the jar files that are found inside the folder and installed on the project >> Right Click over project folder in Eclipse >> Properties >> Java build path >> Libraries Tab >> Add External Jars >> Select each Jar file >> Open >> Apply >> OK.
   9. Program Should be Working now, just click on Start the green round Button on Eclipse.  
 
