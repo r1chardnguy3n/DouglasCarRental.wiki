@@ -1,1 +1,1 @@
-![](images/UML UseCase V2.jpg)
+[[images/UML UseCase V2.jpg]]
