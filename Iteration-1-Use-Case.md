@@ -1,1 +1,1 @@
-[[images/UML UseCase V2.jpg]]
+image
