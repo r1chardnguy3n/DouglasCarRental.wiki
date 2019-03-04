@@ -1,4 +1,4 @@
-### Documentation
+# Documentation
 
 ## Iteration 2
 for iteration 2 we did the Sever Connection Use case and Profile Information Use Case.
