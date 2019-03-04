@@ -1,6 +1,6 @@
-## Documentation
+### Documentation
 
-# Iteration 2
+## Iteration 2
 for iteration 2 we did the Sever Connection Use case and Profile Information Use Case.
 In this Iteration  our application will connect to a Server that will provide our application with vehicle information.
 the information will be displayed for the user.
