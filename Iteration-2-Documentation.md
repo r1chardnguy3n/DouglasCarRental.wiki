@@ -7,5 +7,5 @@ the information will be displayed for the user.
 
 ## Instructions
 1) Clone or download Server from GitHub https://github.com/r1chardnguy3n/CarRentalServer
-![step 1 pic](https://imgur.com/a/JQ4BYz0)
+![step 1 image](https://imgur.com/D1kQnre)
 
