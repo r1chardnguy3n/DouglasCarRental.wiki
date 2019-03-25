@@ -1,1 +1,1 @@
-![](https://github.com/r1chardnguy3n/DouglasCarRental/blob/master/Images/State%20Diagram.jpg)
+![](https://github.com/r1chardnguy3n/DouglasCarRental/blob/images/images/State%20Diagram.jpg)
